@@ -1,0 +1,320 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>TAMARA — Teuku Umar Agrimarine Raya</title>
+  <meta name="description" content="TAMARA - Fresh agrimarine products directly from local farmers & fishermen. Join as a customer or partner.">
+  <style>
+    :root{--bg:#f7fbfb;--accent:#0f7a6c;--accent-2:#2b8fb0;--muted:#6b7280;--card:#ffffff}
+    *{box-sizing:border-box}
+    body{margin:0;font-family:Inter,ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,"Helvetica Neue",Arial;color:#062926;background:var(--bg);line-height:1.5}
+    a{color:inherit;text-decoration:none}
+    header{background:linear-gradient(90deg,var(--accent)10%,var(--accent-2)60%);color:#fff;padding:20px 24px;position:sticky;top:0;z-index:50}
+    .container{max-width:1100px;margin:0 auto;padding:24px}
+    .nav{display:flex;align-items:center;justify-content:space-between}
+    .brand{display:flex;gap:12px;align-items:center}
+    .logo{width:48px;height:48px;border-radius:8px;background:rgba(255,255,255,0.12);display:flex;align-items:center;justify-content:center;font-weight:700}
+    nav ul{display:flex;gap:18px;list-style:none;margin:0;padding:0}
+    nav a{color:#e6fffb;font-weight:600}
+    .hero{padding:64px 0;display:grid;grid-template-columns:1fr 420px;gap:32px;align-items:center}
+    .hero h1{margin:0;font-size:34px;line-height:1.05}
+    .badge{display:inline-block;background:rgba(255,255,255,0.12);padding:6px 10px;border-radius:999px;margin-bottom:14px;font-weight:600}
+    .lead{color:#e6fffb;opacity:0.95;margin-top:12px}
+    .cta{display:flex;gap:12px;margin-top:20px}
+    .btn{background:#fff;color:var(--accent);padding:12px 16px;border-radius:10px;font-weight:700;border:none;cursor:pointer}
+    .btn-outline{background:transparent;border:2px solid rgba(255,255,255,0.18);color:#fff;padding:10px 14px;border-radius:10px}
+    .card{background:var(--card);padding:18px;border-radius:12px;box-shadow:0 6px 18px rgba(8,20,16,0.06)}
+    .features{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:24px}
+    section{padding:48px 0}
+    h2{margin:0 0 12px 0}
+    p{margin:0 0 12px 0;color:var(--muted)}
+    .two-col{display:grid;grid-template-columns:1fr 1fr;gap:20px;align-items:start}
+    .products-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+    .product{padding:12px;border-radius:10px;background:linear-gradient(180deg,#fff,#fbffff);border:1px solid #eef6f5}
+    .small{font-size:13px;color:var(--muted)}
+    footer{padding:28px;color:#0b2a26}
+    form{display:grid;gap:10px}
+    input,textarea,select{padding:10px;border-radius:8px;border:1px solid #dfeeea}
+    .row{display:flex;gap:12px}
+    .roadmap{display:flex;gap:12px}
+    .step{background:#fff;padding:12px;border-radius:10px;flex:1;border:1px solid #eef6f5}
+    .testimonials{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+    .testimonial{background:#fff;padding:14px;border-radius:10px;border:1px solid #eef6f5}
+    /* responsive */
+    @media (max-width:900px){.hero{grid-template-columns:1fr;}.two-col{grid-template-columns:1fr}.features{grid-template-columns:1fr}.products-grid{grid-template-columns:repeat(2,1fr)}.testimonials{grid-template-columns:1fr}}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <div class="brand">
+        <div class="logo">T</div>
+        <div>
+          <div style="font-weight:800">TAMARA</div>
+          <div style="font-size:12px;opacity:0.9">Teuku Umar Agrimarine Raya</div>
+        </div>
+      </div>
+      <nav>
+        <ul>
+          <li><a href="#about">About</a></li>
+          <li><a href="#products">Products</a></li>
+          <li><a href="#how">How it Works</a></li>
+          <li><a href="#partner">Partner</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div>
+        <span class="badge">Fresh • Local • Direct</span>
+        <h1>Fresh Products Directly from the Source — <br>Farmers & Fishermen of Aceh Barat</h1>
+        <p class="lead">TAMARA connects local farmers, fishermen and small producers with customers through a simple web and mobile marketplace. Shop fresh ingredients or join as a partner to sell directly to your community.</p>
+        <div class="cta">
+          <a class="btn" href="#products">Shop Now</a>
+          <a class="btn btn-outline" href="#partner">Become a Partner</a>
+        </div>
+
+        <div class="features card">
+          <div style="display:flex;justify-content:space-between;align-items:center">
+            <strong>Why TAMARA</strong>
+            <span class="small">Trusted · Traceable · Community</span>
+          </div>
+          <div style="margin-top:12px" class="features">
+            <div><strong>Recipe Feature</strong><div class="small">Buy full ingredient lists with one click.</div></div>
+            <div><strong>Traceability</strong><div class="small">Origin, harvest date & freshness.</div></div>
+            <div><strong>Partner App</strong><div class="small">Manage stock, orders & reports.</div></div>
+          </div>
+        </div>
+      </div>
+
+      <aside class="card">
+        <h3 style="margin-top:0">Quick Start</h3>
+        <p class="small">Install app or use the webstore to browse fresh local produce. Our pilot focuses on Aceh Barat with plans to expand.</p>
+        <div style="margin-top:12px">
+          <strong>Initial targets</strong>
+          <ul class="small">
+            <li>10 partner producers</li>
+            <li>200 active users (year 1)</li>
+            <li>Payment & delivery options</li>
+          </ul>
+        </div>
+      </aside>
+    </section>
+
+    <section id="about">
+      <div class="card">
+        <h2>About TAMARA</h2>
+        <p>TAMARA (Teuku Umar Agrimarine Raya) is a student-led digital startup developed at Universitas Teuku Umar. Our mission is to digitize the agrimarine supply chain in Aceh Barat, increase farmers' and fishers' income, and provide an educational platform for students to practice entrepreneurship.</p>
+        <div class="two-col" style="margin-top:18px">
+          <div>
+            <h3>Vision</h3>
+            <p class="small">To become the leading digital agrimarine ecosystem empowering coastal communities and local farmers through technology.</p>
+            <h3 style="margin-top:12px">Mission</h3>
+            <ul class="small">
+              <li>Connect local producers with consumers via efficient digital platforms.</li>
+              <li>Expand market access to improve livelihoods.</li>
+              <li>Serve as a digital entrepreneurship learning space for UTU students.</li>
+              <li>Promote commercialization of local agri and marine products.</li>
+            </ul>
+          </div>
+          <div>
+            <h3>Team</h3>
+            <p class="small">CEO • CMO • CTO • COO — supported by community partners and university mentors.</p>
+            <h3 style="margin-top:12px">Funding</h3>
+            <p class="small">Initial funds sourced from campus support, team contributions, and potential local investors. Seed budget example: Rp 50,000,000 for development, marketing, operations and legal.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="products">
+      <h2>Products & Services</h2>
+      <p class="small">We offer fresh vegetables, fruits, seafood and agro-marine products from both campus production and local producers. Services include the consumer marketplace, partner app, recipe bundles, and traceability labels.</p>
+
+      <div class="products-grid" style="margin-top:14px">
+        <div class="product">
+          <strong>Fresh Vegetables</strong>
+          <div class="small">Locally grown, daily harvests.</div>
+        </div>
+        <div class="product">
+          <strong>Fresh Seafood</strong>
+          <div class="small">Direct from fishermen, carefully packaged.</div>
+        </div>
+        <div class="product">
+          <strong>Fruit & Agro Products</strong>
+          <div class="small">Seasonal fruit and university-produced items.</div>
+        </div>
+        <div class="product">
+          <strong>Recipe Bundles</strong>
+          <div class="small">All ingredients for a dish in one click.</div>
+        </div>
+        <div class="product">
+          <strong>Partner App</strong>
+          <div class="small">Stock, order & sales analytics for producers.</div>
+        </div>
+        <div class="product">
+          <strong>Traceability Labels</strong>
+          <div class="small">Origin, harvest date & freshness status.</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="how">
+      <div class="card">
+        <h2>How It Works</h2>
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:16px">
+          <div>
+            <h3>For Customers</h3>
+            <ol class="small">
+              <li>Browse products on the website or mobile app.</li>
+              <li>Select items or choose a recipe bundle.</li>
+              <li>Checkout using secure payment options.</li>
+              <li>Order routed to nearby partner for fast delivery.</li>
+            </ol>
+          </div>
+          <div>
+            <h3>For Producers</h3>
+            <ol class="small">
+              <li>Register as a partner and complete profile.</li>
+              <li>Upload product listings and availability.</li>
+              <li>Receive orders and prepare items for direct delivery.</li>
+              <li>Get transparent settlements and sales reports.</li>
+            </ol>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="features">
+      <div class="card">
+        <h2>Key Features</h2>
+        <div class="features" style="gap:14px;margin-top:12px">
+          <div style="background:linear-gradient(180deg,#fff,#fbfffd);padding:12px;border-radius:10px;border:1px solid #eef6f5">
+            <strong>Recipe Feature</strong>
+            <p class="small">Create shopping bundles from recipes so customers can purchase every ingredient at once.</p>
+          </div>
+          <div style="background:linear-gradient(180deg,#fff,#fbfffd);padding:12px;border-radius:10px;border:1px solid #eef6f5">
+            <strong>Traceability</strong>
+            <p class="small">Each product includes origin data, harvest date and freshness indicators.</p>
+          </div>
+          <div style="background:linear-gradient(180deg,#fff,#fbfffd);padding:12px;border-radius:10px;border:1px solid #eef6f5">
+            <strong>Local Fast Delivery</strong>
+            <p class="small">Optimized routing and packaging to preserve freshness.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="partner">
+      <div class="card">
+        <h2>Become a Partner</h2>
+        <p class="small">Join TAMARA as a farmer, fisherman or local producer. Grow your market access with simple onboarding and transparent fees.</p>
+        <div style="display:grid;grid-template-columns:1fr 380px;gap:16px;margin-top:12px">
+          <div>
+            <h3>Benefits</h3>
+            <ul class="small">
+              <li>Access to a wider customer base</li>
+              <li>Transparent transaction records</li>
+              <li>Training modules and support</li>
+              <li>Low subscription & transaction fees</li>
+            </ul>
+            <h3 style="margin-top:12px">Requirements</h3>
+            <p class="small">Valid ID, proof of produce origin, and basic contact info. TAMARA provides onboarding assistance.</p>
+          </div>
+
+          <aside class="card">
+            <h3 style="margin-top:0">Partner Registration</h3>
+            <form id="partnerForm">
+              <input type="text" name="name" placeholder="Full name / Farm name" required />
+              <input type="text" name="location" placeholder="Village / District" required />
+              <input type="tel" name="phone" placeholder="Phone / WhatsApp" required />
+              <select name="type">
+                <option value="farmer">Farmer</option>
+                <option value="fisherman">Fisherman</option>
+                <option value="umkm">UMKM / Small Business</option>
+              </select>
+              <textarea name="note" placeholder="Short note about your products" rows="3"></textarea>
+              <button type="submit" class="btn" style="width:100%">Submit Application</button>
+            </form>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section id="roadmap">
+      <h2>Development Roadmap</h2>
+      <div class="roadmap" style="margin-top:12px">
+        <div class="step"><strong>Phase 1</strong><div class="small">Prototype finalization & internal testing with 10 partner producers.</div></div>
+        <div class="step"><strong>Phase 2</strong><div class="small">Official launch in Aceh Barat, add logistics automation & recipe features.</div></div>
+        <div class="step"><strong>Phase 3</strong><div class="small">Regional expansion & analytics tools for partners.</div></div>
+      </div>
+    </section>
+
+    <section id="testimonials">
+      <h2>Testimonials</h2>
+      <div class="testimonials" style="margin-top:12px">
+        <div class="testimonial">
+          <p class="small">"TAMARA helped me sell my catch directly to customers — no middleman. I earn more and waste less."</p>
+          <strong style="display:block;margin-top:10px">— Local Fisherman</strong>
+        </div>
+        <div class="testimonial">
+          <p class="small">"As a student, ordering recipe bundles makes cooking simple and affordable."</p>
+          <strong style="display:block;margin-top:10px">— UTU Student</strong>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <div class="card">
+        <h2>Contact & Social</h2>
+        <p class="small">Get in touch: email <strong>contact@tamara.example</strong> or WhatsApp <strong>+62 8xx-xxxx-xxxx</strong>. Office: Universitas Teuku Umar, Aceh Barat.</p>
+        <div class="row" style="margin-top:12px">
+          <form style="flex:1" id="contactForm">
+            <input type="text" name="name" placeholder="Your name" required />
+            <input type="email" name="email" placeholder="Email" required />
+            <textarea name="message" rows="3" placeholder="Message"></textarea>
+            <div style="display:flex;gap:8px;margin-top:6px">
+              <button type="submit" class="btn">Send Message</button>
+              <button type="button" class="btn btn-outline" onclick="window.location.href='https://instagram.com'">Instagram</button>
+            </div>
+          </form>
+          <div style="width:320px">
+            <h3 style="margin-top:0">Office Hours</h3>
+            <p class="small">Mon–Fri: 09:00–17:00 <br/>Pilot region: Aceh Barat</p>
+            <h3 style="margin-top:12px">Follow</h3>
+            <p class="small">Instagram • Facebook • TikTok</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <div class="container" style="display:flex;justify-content:space-between;align-items:center">
+      <div>
+        <strong>TAMARA</strong><div class="small">Teuku Umar Agrimarine Raya — empowering local producers</div>
+      </div>
+      <div class="small">© <span id="year"></span> TAMARA. All rights reserved.</div>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+    document.getElementById('partnerForm').addEventListener('submit', function(e){
+      e.preventDefault();
+      alert('Thank you — your application has been submitted. The TAMARA team will contact you.');
+      e.target.reset();
+    });
+    document.getElementById('contactForm').addEventListener('submit', function(e){
+      e.preventDefault();
+      alert('Message sent. We will reply soon.');
+      e.target.reset();
+    });
+  </script>
+</body>
+</html>
